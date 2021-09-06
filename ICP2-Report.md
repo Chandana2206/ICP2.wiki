@@ -51,6 +51,8 @@ I have edited the html and CSS file to bring in the bell icon and profile image.
 * The cube should be center-aligned
 * No mandatory of colors (you can choose colors you like)
 
+I have used color_grid class to make the grid. CSS is written to have it 70px
+
 ![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/3-1.png)
 
 
