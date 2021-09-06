@@ -10,7 +10,7 @@
 
 The below screenshot shows the above three tags with their relevant comments
 
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-1.PNG)
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-1.png)
 
 * ordered list
 * at least two div & span elements
@@ -21,9 +21,12 @@ The below screenshot shows the above three tags with their relevant comments
 
 * any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-3.PNG)
+I have used the video tag with controls keyword to have the controls like play, pause etc.
+
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-3.png)
 
 ### Outputs for HTML Task
+
 
 ![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-4.PNG)
 
@@ -35,6 +38,8 @@ The below screenshot shows the above three tags with their relevant comments
 
 
 ## CSS Task
+
+I have edited the html and CSS file to bring in the bell icon and profile image. I used the grid method to bring in the recent tabs.
 
 1. Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
 
