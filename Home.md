@@ -12,14 +12,12 @@ The below screenshot shows the above three tags with their relevant comments
 
 ![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-1.png)
 
-![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-1.png)
-
 * ordered list
 * at least two div & span elements
 * at least four block and inline elements
 * images at appropriate locations in the HTML file and should be clickable,i.e., when you click the image, it should redirect you to the location of the image in a new tab
 
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-2.PNG)
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-2.png)
 
 * any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
