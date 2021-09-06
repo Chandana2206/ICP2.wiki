@@ -12,6 +12,8 @@ The below screenshot shows the above three tags with their relevant comments
 
 ![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-1.png)
 
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-1.png)
+
 * ordered list
 * at least two div & span elements
 * at least four block and inline elements
