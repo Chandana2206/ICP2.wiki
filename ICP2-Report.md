@@ -17,13 +17,12 @@ The below screenshot shows the above three tags with their relevant comments
 * at least four block and inline elements
 * images at appropriate locations in the HTML file and should be clickable,i.e., when you click the image, it should redirect you to the location of the image in a new tab
 
-![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-2.png)
 
 * any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 I have used the video tag with controls keyword to have the controls like play, pause etc.
 
-![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-3.png)
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-2.png)
 
 ### Outputs for HTML Task
 
