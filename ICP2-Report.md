@@ -28,6 +28,8 @@ I have used the video tag with controls keyword to have the controls like play, 
 
 ![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-3.png)
 
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-4.png)
+
 
 ## CSS Task
 
@@ -49,9 +51,7 @@ I have edited the html and CSS file to bring in the bell icon and profile image.
 * The cube should be center-aligned
 * No mandatory of colors (you can choose colors you like)
 
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/3-1.png)
 
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3.PNG)
 
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3-1.PNG)
-
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/3-2.PNG)
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/3-2.png)
