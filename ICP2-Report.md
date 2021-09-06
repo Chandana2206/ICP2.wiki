@@ -26,14 +26,7 @@ I have used the video tag with controls keyword to have the controls like play, 
 
 ### Outputs for HTML Task
 
-
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-4.PNG)
-
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-5.PNG)
-
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-6.PNG)
-
-![](https://github.com/pruthvikasani/ICP2Demo/blob/main/Documentation/1-7.PNG)
+![](https://github.com/Chandana2206/ICP2/blob/main/Documentation/1-3.png)
 
 
 ## CSS Task
